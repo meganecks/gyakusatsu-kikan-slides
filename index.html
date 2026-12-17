@@ -100,10 +100,10 @@ p,li{font-size:22px;line-height:1.85;letter-spacing:.03em}
 .tl.after{border-top-color:var(--red)}
 .tl.after{border-top-color:var(--ink)}
 .tl.after .ev::before{border-color:var(--ink);background:var(--bg)}
-.tl.after .ev.out::before{border-color:var(--red);background:var(--red)}
-.tl.after .ev.out .yr,.tl.after .ev.out .nm{color:var(--red)}
-.tl.after .ev.not::before{border-color:var(--cyan);background:var(--cyan)}
-.tl.after .ev.not .yr,.tl.after .ev.not .nm{color:var(--cyan)}
+.tl.after .ev.out::before{border-color:var(--ink);background:var(--ink)}
+.tl.after .ev.out .yr,.tl.after .ev.out .nm{color:var(--ink)}
+.tl.after .ev.not::before{border:1px dashed var(--dim);background:var(--bg)}
+.tl.after .ev.not .yr,.tl.after .ev.not .nm{color:var(--dim)}
 .mark2007{font-family:var(--sans);font-size:14px;letter-spacing:.2em;color:var(--dim);margin-top:18px}
 /* 相関マップ */
 .map{position:relative;width:1112px;height:470px;margin-top:-8px}
@@ -122,7 +122,8 @@ p,li{font-size:22px;line-height:1.85;letter-spacing:.03em}
 .tier{border:1px solid var(--line);padding:14px 20px;display:flex;gap:20px;align-items:baseline;margin-bottom:12px;background:var(--panel)}
 .tier .lv{font-family:var(--sans);font-size:14px;letter-spacing:.12em;width:150px;flex:none;padding-left:10px}
 .tier p{font-size:19px;line-height:1.7}
-.t1 .lv{border-left:4px solid var(--cyan)} .t2 .lv{border-left:4px solid #ffd166} .t3 .lv{border-left:4px solid var(--red)}
+.t1 .lv{border-left:4px solid var(--ink)} .t2 .lv{border-left:4px solid var(--dim)} .t3 .lv{border-left:4px solid #5f5c57}
+#track>section:nth-of-type(10),#track>section:nth-of-type(11),#track>section:nth-of-type(17),#track>section:nth-of-type(22){--red:#ece9e2;--cyan:#9a968e}
 /* 人物 */
 .chars{display:flex;gap:16px;margin-top:20px}
 .char{flex:1;border:1px solid var(--line);padding:22px 18px;background:var(--panel);min-height:300px;display:flex;flex-direction:column;justify-content:space-between}
@@ -157,7 +158,8 @@ p,li{font-size:22px;line-height:1.85;letter-spacing:.03em}
 @keyframes breathe{0%,100%{opacity:.18}50%{opacity:.85}}
 @media (prefers-reduced-motion:reduce){[data-tip].hb::after,[data-tip].hi::after,[data-tipref].hi::after{animation:none;opacity:.6}}
 .quote{margin-top:20px;border:1px solid var(--line);background:var(--panel);padding:16px 22px}
-.quote .qh{font-family:var(--sans);font-size:13px;letter-spacing:.15em;color:var(--cyan);margin-bottom:8px}
+.quote .qh{font-family:var(--sans);font-size:13px;letter-spacing:.15em;color:var(--dim);margin-bottom:8px}
+#tip small[style]{color:var(--dim)!important}
 .quote p{font-size:17px;line-height:1.85;letter-spacing:.02em}
 .quote .seg{transition:background .2s,color .2s}
 .quote .seg:hover{background:var(--ink);color:var(--bg)}
@@ -415,7 +417,7 @@ p,li{font-size:22px;line-height:1.85;letter-spacing:.03em}
     <div class="ev out" tabindex="0" data-tip="2022年2月のロシアによる全面侵攻以降、無人機が戦場の主役になった。本書には、まったく見えていなかった。本書の戦闘は、人が主体。"><div class="yr">2022〜</div><div class="nm">ウクライナの<br>ドローン戦</div></div>
     <div class="ev not" tabindex="0" data-wide="1" data-tip="<b>起きなかったこと</b>｜本書では、手作りの核爆弾でサラエボが消え、核はテロに使われる「カジュアルで使い勝手のよい爆弾」になっている。｜現実には、2007年以降、核がテロに使われた例はない。<small>本書の設定は、9ページの引用と本人の言葉を参照</small>"><div class="yr">2007〜</div><div class="nm">核の<br>カジュアル化</div></div>
   </div>
-  <div class="mark2007"><span style="color:var(--red)">▲ 赤は、本書にまったく見えていなかったこと</span>　／　<span style="color:var(--cyan)">水色は、本書では起きたが、現実には起きなかったこと</span></div>
+  <div class="mark2007"><span style="color:var(--ink)">◆ 塗りつぶしは、本書にまったく見えていなかったこと</span>　／　<span style="color:var(--dim)">◇ 点線は、本書では起きたが、現実には起きなかったこと</span></div>
 </div>
 </section>
 
